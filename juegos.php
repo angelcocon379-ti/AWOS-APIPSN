@@ -24,8 +24,6 @@ $info = $data[12]; // primer juego del resultado
         .card-header { background: #ffd900ff; color: white; padding: 15px; text-align: center; }
         .card-body { padding: 20px; }
         .flag { width: 100%; height: auto; border-bottom: 1px solid #ddd; }
-        /* Esta clase se mantiene aunque esta API solo trae una imagen principal */
-        .escudo { width: 10%; height: 10%; border-bottom: 1px solid #ddd; display: none; } 
         ul { list-style: none; padding: 0; }
         li { margin-bottom: 10px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
     </style>
@@ -47,4 +45,5 @@ $info = $data[12]; // primer juego del resultado
         </div>
     </div>
 </body>
+
 </html>
